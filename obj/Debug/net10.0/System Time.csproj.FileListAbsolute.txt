@@ -1,0 +1,4 @@
+C:\Users\Admin\Downloads\System Time\obj\Debug\net10.0\System Time.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\System Time\obj\Debug\net10.0\System Time.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\System Time\obj\Debug\net10.0\System Time.AssemblyInfo.cs
+C:\Users\Admin\Downloads\System Time\obj\Debug\net10.0\System Time.csproj.CoreCompileInputs.cache
